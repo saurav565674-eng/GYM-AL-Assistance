@@ -49,7 +49,11 @@ class LungesDetector(BaseExercise):
             front_ankle_idx = self.RIGHT_ANKLE
             shoulder_idx_for_torso = self.RIGHT_SHOULDER
 
-        key_landmarks_visible = landmarks[front_hip_idx].visibility > self.MIN_VISIBILITY and landmarks[front_knee_idx].visibility > self.MIN_VISIBILITY and landmarks[front_ankle_idx].visibility > self.MIN_VISIBILITY
+        key_landmarks_visible = (
+            landmarks[front_hip_idx].visibility > self.MIN_VISIBILITY
+            and landmarks[front_knee_idx].visibility > self.MIN_VISIBILITY
+            and landmarks[front_ankle_idx].visibility > self.MIN_VISIBILITY
+        )
 
         if key_landmarks_visible:
             if front_knee_angle < self.DOWN_THRESHOLD:
@@ -80,4 +84,3 @@ class LungesDetector(BaseExercise):
             "torso_angle": int(torso_angle),
             "balance_status": balance_status,
         }
-    
