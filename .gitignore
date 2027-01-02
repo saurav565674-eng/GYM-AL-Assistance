@@ -1,77 +1,69 @@
 # Python
 __pycache__/
-*.pyc
-
-# Virtual environment
-.venv/
-.env/
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Database
-Main App/data.db
-
-# Logs
-*.log
-# Virtual Environment
-venv/
-.venv/
-
-# Environment Variables (Secrets)
-.env
-.env.*
-
-# Python Cache
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Python Build Files
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.Python
 build/
 dist/
-*.egg-info/
 
-# IDE Files
-.vscode/
-.idea/
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
 
-# Logs
-*.log
-logs/
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
 
-# Testing and Cache
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-htmlcov/
+# Local databases
+data.db
+Main App/data.db
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
 
-# Jupyter Notebook
-.ipynb_checkpoints/
-
-# Machine Learning Models (Generated Files)
+# Large ML models & generated artifacts
 *.pkl
 *.joblib
 *.h5
 *.keras
 *.pt
 *.pth
+*.task
+ml_models/*.task
 
-# OS Files
+# Generated media & temp files
+*.mp3
+*.wav
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Testing, linting & coverage caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
 .DS_Store
 Thumbs.db
-
-.env
-.env.*
-!.env.example
-.venv/
-venv/
-__pycache__/
-
-data.db
-*.db
 desktop.ini
-Thumbs.db

@@ -1,0 +1,27 @@
+[project]
+name = "ai-gym-trainer"
+version = "1.0.0"
+description = "Real-time AI Gym Coach powered by Streamlit, MediaPipe PoseLandmarker, and optional Groq voice coaching."
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+exclude = [
+    ".venv",
+    "venv",
+    "__pycache__",
+    "ml_models",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
